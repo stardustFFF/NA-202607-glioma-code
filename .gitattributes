@@ -1,0 +1,4 @@
+# MANIFEST.csv records the raw-byte MD5 of every file in this package, so git
+# must not rewrite line endings on checkout: a clone has to hash to the same
+# values. Treating every path as non-text disables all EOL conversion.
+* -text

@@ -1,0 +1,15 @@
+# OS / editor noise. The package itself ships only code and documents, so this
+# exists to keep a working copy clean, not to exclude analysis files.
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
